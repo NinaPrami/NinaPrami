@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hallo, ich bin Nina 👋
 
-<!--
-**NinaPrami/NinaPrami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aus Technik wird Alltag.**
 
-Here are some ideas to get you started:
+Ich bin Gründerin von PramiLabs in Oberösterreich und vereinfache scheinbar komplizierte Dinge für Menschen, die von viel Technik eher abgeschreckt sind.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Woran ich arbeite
+
+- **Dein Zuhause auf einen Blick** – ruhige Familien-Übersicht für Home Assistant, für Wandtablet, Foldable und Handy
+- **MixMaster** – App für Farbverwaltung und Mischrezepte, mit Flutter und Figma
+- **PramiLabs Design System** – Farben, Komponenten und responsive Vorlagen, hell und dunkel
+
+## Meine Themen
+
+Home Assistant · Dashboard-Design · Flutter · Dart · Figma · UI/UX · Designsysteme · responsive Layouts
+
+Ich arbeite schriftlich und asynchron, klar abgegrenzt und zu Festpreisen.
+
+📍 Oberösterreich, Österreich · [LinkedIn](https://www.linkedin.com/in/nina-pramendorfer/)
